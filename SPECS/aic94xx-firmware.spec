@@ -1,7 +1,7 @@
 Name:		aic94xx-firmware
 Summary:	Adaptec SAS 44300, 48300, 58300 Sequencer Firmware for AIC94xx driver
 Version:	30
-Release:	5%{?dist}
+Release:	6%{?dist}
 License:	Redistributable, no modification permitted
 Group:		System Environment/Kernel
 Source0:	http://download.adaptec.com/scsi/linux/aic94xx-seq-%{version}-1.tar.gz
@@ -40,6 +40,9 @@ rm -rf %{buildroot}
 /lib/firmware/aic94xx-seq.fw
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 30-6
+- Mass rebuild 2013-12-27
+
 * Wed Feb 13 2013 Fedora Release Engineering <rel-eng@lists.fedoraproject.org> - 30-5
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_19_Mass_Rebuild
 
